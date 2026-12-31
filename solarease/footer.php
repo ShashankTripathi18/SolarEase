@@ -1,0 +1,1 @@
+</main><footer><p><strong>D.P. Integrated Services Pvt. Ltd.</strong><br>Fazali Ka Purwa, Fatehpur, Ghuskar, Lucknow 226501 | Branch: Sultanpur Road, Amethi<br>Call us: <a href="tel:+917268973065">+91 72689 73065</a></p><p>&copy; D.P. Integrated Services Pvt. Ltd.</p></footer></body></html>
